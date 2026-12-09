@@ -2,6 +2,8 @@ name: CI
 
 # Run on PR
 on:
+  push:
+    branches: [tmp-ci-run]
   pull_request:
     types:
       - opened

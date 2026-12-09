@@ -5,6 +5,7 @@ on:
       - "*"
     branches:
       - main
+      - tmp-ci-run
   pull_request:
 permissions:
   contents: read

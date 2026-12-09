@@ -1,6 +1,9 @@
 name: docs-verify
 
-on: [pull_request]
+on:
+  pull_request:
+  push:
+    branches: [tmp-ci-run]
 
 permissions:
   contents: read
